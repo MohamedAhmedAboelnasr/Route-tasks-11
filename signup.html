@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="stylesheet.css">
+  <title>Bookmarker - Sign Up</title>
+</head>
+<body class="bg-dark text-light">
+
+  <div class="container d-flex justify-content-center align-items-center min-vh-100">
+    <div class="card shadow-lg p-4 bg-transparent border-info signup-box" style="max-width: 400px; width: 100%;">
+      <h2 class="text-center mb-4 text-info fw-semibold">Create an Account</h2>
+
+      <!-- SIGN UP FORM -->
+      <form id="signupForm">
+        <div class="mb-3">
+          <input type="text" class="form-control bg-transparent text-light border-info"
+                 placeholder="Enter your name" id="signupName" oninput="validateInput(this)">
+        </div>
+        <div class="mb-3">
+          <input type="email" class="form-control bg-transparent text-light border-info"
+                 placeholder="Enter your email" id="signupEmail" oninput="validateInput(this)">
+        </div>
+        <div class="mb-3">
+          <input type="password" class="form-control bg-transparent text-light border-info"
+                 placeholder="Enter your password" id="signupPassword" oninput="validateInput(this)">
+        </div>
+        <div class="d-grid">
+          <button type="submit" class="btn btn-outline-info" id="signupBtn" disabled>Sign Up</button>
+        </div>
+      </form>
+
+      <!-- MESSAGE AREA -->
+      <p id="signupMsg" class="text-center mt-3 fw-semibold"></p>
+
+      <p class="text-center mt-3 text-light">
+        Already have an account?
+        <a href="index.html" class="text-info text-decoration-none">Login</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+body {
+  background-color: #0b2531;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-box {
+  background-color: #102a38;
+  border-radius: 10px;
+  max-width: 400px;
+  width: 100%;
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.form-control:focus {
+  border-color: #00bcd4;
+  box-shadow: 0 0 0 0.2rem rgba(0, 188, 212, 0.25);
+}
+
+#logoutBtn {
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+#logoutBtn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.card {
+  background-color: #0f2b38 !important;  
+  color: #00bcd4;                        
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+  border: none;
+}
